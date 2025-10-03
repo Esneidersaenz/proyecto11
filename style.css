@@ -1,0 +1,157 @@
+/* ==== Reset básico ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ==== Estilos generales ==== */
+body {
+  background: linear-gradient(135deg, #f4f6f9, #e6e9ff);
+  color: #333;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* ==== Header ==== */
+.header {
+  background: linear-gradient(90deg, #6a11cb, #021942);
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+/* ==== Sección Intro ==== */
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  background: #fff;
+  flex-wrap: wrap;
+  border-bottom: 5px solid #2575fc;
+}
+
+.intro-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.intro-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #6a11cb;
+}
+
+.intro-text h2 span {
+  color: #ff4c29;
+  font-weight: bold;
+}
+
+.intro-text p {
+  font-size: 1.2rem;
+  color: #444;
+  background: #e6e9ff;
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* Imagen de presentación */
+.intro-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.intro-img img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+  border: 5px solid #2575fc;
+  transition: transform 0.3s ease;
+}
+
+.intro-img img:hover {
+  transform: scale(1.05);
+}
+
+/* ==== Profile ==== */
+.profile {
+  padding: 60px 10%;
+  background: linear-gradient(135deg, #ffffff, #fcefee);
+}
+
+.profile h3 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #1cbdb5;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.profile p {
+  font-size: 1.1rem;
+  color: #333;
+  background: #fff;
+  padding: 15px;
+  border-left: 5px solid #ff4c29;
+  border-radius: 8px;
+}
+
+/* ==== Portfolio ==== */
+.portfolio {
+  padding: 60px 10%;
+  background: linear-gradient(135deg, #e6e9ff, #ffffff);
+  text-align: center;
+}
+
+.portfolio h3 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #2575fc;
+}
+
+/* === NUEVO: contenedor en fila === */
+.project-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+/* === Tarjetas de proyecto === */
+.project {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  border-left: 6px solid #6a11cb;
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.3);
+}
+
+.project h4 {
+  margin-bottom: 10px;
+  color: #6a11cb;
+  font-size: 1.4rem;
+}
+
+.project p {
+  color: #555;
+}
